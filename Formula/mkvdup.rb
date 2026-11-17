@@ -9,27 +9,27 @@ class Mkvdup < Formula
   desc "Storage deduplication tool for MKV files and their source media"
   homepage "https://github.com/stuckj/mkvdup"
   license "MIT"
-  version "1.9.3"
+  version "1.9.4"
 
   on_macos do
     on_arm do
-      url "https://github.com/stuckj/mkvdup/releases/download/v1.9.3/mkvdup_darwin_arm64.tar.gz"
-      sha256 "9cdb9151ea440037013335b28ff03d4146a5f1c28cd8a00210e6dd8967a0614b"
+      url "https://github.com/stuckj/mkvdup/releases/download/v1.9.4/mkvdup_darwin_arm64.tar.gz"
+      sha256 "5f5c031d8f27338fc67679a3ec005371283da49aac51849ebede2ffdde7b85fa"
     end
     on_intel do
-      url "https://github.com/stuckj/mkvdup/releases/download/v1.9.3/mkvdup_darwin_amd64.tar.gz"
-      sha256 "f77974b61257519eb861780a9c969d0fbfa0f21f06565a2627cdc8665e7796a5"
+      url "https://github.com/stuckj/mkvdup/releases/download/v1.9.4/mkvdup_darwin_amd64.tar.gz"
+      sha256 "7db562d14f3cd02578b77512370289d7e37a0e69708b4dcedfb801f44fdd712a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/stuckj/mkvdup/releases/download/v1.9.3/mkvdup_linux_arm64.tar.gz"
-      sha256 "30f7bfbccf83cc73ca40712abb87cf44e0e3d65f08a59eced39b6930947d98da"
+      url "https://github.com/stuckj/mkvdup/releases/download/v1.9.4/mkvdup_linux_arm64.tar.gz"
+      sha256 "c76eb984ed0226da562ac20f594232e62ba09d7eae9c71e081bfe59d4872ab16"
     end
     on_intel do
-      url "https://github.com/stuckj/mkvdup/releases/download/v1.9.3/mkvdup_linux_amd64.tar.gz"
-      sha256 "1430f4f27ebf12b2dc93bbe014851b740c2703f3537a426af9938e6fdc43e5b1"
+      url "https://github.com/stuckj/mkvdup/releases/download/v1.9.4/mkvdup_linux_amd64.tar.gz"
+      sha256 "6a841894eae0eded843b9348c916aff966c4e55f86c9a5e8805bb6571897c3c8"
     end
   end
 
