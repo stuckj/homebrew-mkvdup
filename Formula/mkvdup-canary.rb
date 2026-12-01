@@ -11,27 +11,27 @@ class MkvdupCanary < Formula
   desc "Storage deduplication tool for MKV files (canary/pre-release)"
   homepage "https://github.com/stuckj/mkvdup"
   license "MIT"
-  version "1.10.0-canary.2"
+  version "1.10.0-canary.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/stuckj/mkvdup/releases/download/v1.10.0-canary.2/mkvdup-canary_darwin_arm64.tar.gz"
-      sha256 "799058dc715611136f63bc30a19cd3004544215f53766bdd0ee01563de6992e0"
+      url "https://github.com/stuckj/mkvdup/releases/download/v1.10.0-canary.3/mkvdup-canary_darwin_arm64.tar.gz"
+      sha256 "53ea7624f7d59d6fa6ef1cd036ba39963de6f73182936d74d27c0e050ef93a0a"
     end
     on_intel do
-      url "https://github.com/stuckj/mkvdup/releases/download/v1.10.0-canary.2/mkvdup-canary_darwin_amd64.tar.gz"
-      sha256 "e144856f1aebf1b150ef6092c6d4f71dcc3387aea9cbb60d9582d1ef3e4561b4"
+      url "https://github.com/stuckj/mkvdup/releases/download/v1.10.0-canary.3/mkvdup-canary_darwin_amd64.tar.gz"
+      sha256 "539bf2c7d5cb8db65691a4d2dc1a74b3e3184e337a638318db2720af4bb9ffae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/stuckj/mkvdup/releases/download/v1.10.0-canary.2/mkvdup-canary_linux_arm64.tar.gz"
-      sha256 "2c6525a47034c543e958b4ab197ad09b4ff72d6953ab1b9371cfb4e9d493a5aa"
+      url "https://github.com/stuckj/mkvdup/releases/download/v1.10.0-canary.3/mkvdup-canary_linux_arm64.tar.gz"
+      sha256 "be569f5ce655a633a31a6fb741e6b8cebcba2401016521d51f0ac6044cee7ef7"
     end
     on_intel do
-      url "https://github.com/stuckj/mkvdup/releases/download/v1.10.0-canary.2/mkvdup-canary_linux_amd64.tar.gz"
-      sha256 "24a1ca33c8f0b9138bce862b7828d7bbeb8697797ac47180f4cbabec1cc6d279"
+      url "https://github.com/stuckj/mkvdup/releases/download/v1.10.0-canary.3/mkvdup-canary_linux_amd64.tar.gz"
+      sha256 "0766cd879c1fd14bc432774999548950c5a32f52c30d3ecb38faa4fbc915d16d"
     end
   end
 
